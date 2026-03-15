@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "777454527632",
+    "project_id": "gimnasiogym-89e97",
+    "storage_bucket": "gimnasiogym-89e97.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:777454527632:android:0466cf0737796a5a90a415",
+        "android_client_info": {
+          "package_name": "com.happysystem.gimnasiogym"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBj3H0YkL2C7fMcvFgIj6JweVIIKanR5l8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
